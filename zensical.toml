@@ -1,0 +1,70 @@
+
+[project]
+site_name = "JACoW - IT Documentation"
+site_author = "Ivan Andrian"
+site_url = "https://it-docs.JACoW.org"
+repo_name = "jacow-org/docs-it"
+repo_url = "https://github.com/jacow-org/docs-it"
+extra_css = [
+  "stylesheets/open_in_new_tab.css",
+]
+extra_javascript = [
+  "javascripts/open_in_new_tab.js",
+]
+
+nav = [
+  { "Introduction" = "index.md" },
+  { "Networking" = "networking.md" },
+  { "Hardware" = "hardware.md" },
+  { "Software" = [
+    { "Standard Base Software" = "software/software.md" },
+    { "Preparing Multiple Workstations" = "software/multipleworkstations.md" },
+    { "Computer Setup Guides" = [
+      { "Fonts" = "software/PCsetup/fonts.md" },
+      { "Distiller" = "software/PCsetup/distiller.md" },
+      { "Acrobat" = "software/PCsetup/acrobat.md" },
+      { "Adobe PDF printer" = "software/PCsetup/pdfprinter.md" },
+      { "Word 365" = "software/PCsetup/word365.md" },
+      { "PowerPoint 365" = "software/PCsetup/powerpoint365.md" },
+      { "MiKTeX" = "software/PCsetup/miktex.md" },
+      { "Firefox" = "software/PCsetup/firefox.md" },
+      { "PitStop Activation" = "software/PCsetup/pitstop-activation.md" },
+      { "PitStop Configuration" = "software/PCsetup/pitstop-configuration.md" },
+    ] },
+    { "Tools" = [
+      { "PDF comparison" = "software/Tools/PDFcompare.md" },
+      { "Mobile app" = "software/Tools/mobileapp.md" },
+    ] },
+  ] },
+  { "Backup System" = "backup.md" },
+  { "Space Planning" = "spaceplanning.md" },
+  { "Ergononomics" = "ergonomics.md" },
+]
+
+[project.theme]
+variant = "classic"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "orange"
+toggle.icon = "material/brightness-7"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "orange"
+toggle.icon = "material/brightness-4"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+admonition = {}
+#attr_list = {}
+
+[project.plugins.privacy]
+
+[project.plugins.search]
+
+[project.plugins.git-revision-date-localized]
+type = "datetime"
